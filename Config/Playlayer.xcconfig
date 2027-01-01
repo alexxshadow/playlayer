@@ -1,0 +1,3 @@
+// Local overrides apply to all three targets. Keep relay credentials on the Mac.
+PLAYLAYER_BUNDLE_ID = io.3oh.playlayer
+#include? "Local.xcconfig"

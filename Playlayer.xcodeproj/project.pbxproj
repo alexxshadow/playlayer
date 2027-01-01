@@ -1,0 +1,578 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		23F24EF1AE0F3F9CB0021CA9 /* Content.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9859379A2CF5BA0E4D2EAC9F /* Content.swift */; };
+		29ABBD9F26C8F3DC7639F470 /* Dictation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ECA3E635E609C85A21AAFCB /* Dictation.swift */; };
+		3054A028D248DDBB59105A12 /* LayerWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6225137D429E90DF1087A3E /* LayerWebView.swift */; };
+		4E69F3D760272A321DC344AC /* RoomUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C8C35A8892461BBA4B0BE9E /* RoomUITests.swift */; };
+		6418450800AE4C286A4ADC93 /* Geometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9883E56EC2BD4616DA0914BF /* Geometry.swift */; };
+		64E82F58BA32D507DFC8D6DB /* Welding.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74BCBA657E0A4105063D658 /* Welding.swift */; };
+		890320442C9D4327DE2C9674 /* Panel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 392C41908A7892DA8C176317 /* Panel.swift */; };
+		8FCCDDA85AA01EB98BC67163 /* PlaylayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1B6C5B96CC78A5146A0AC64 /* PlaylayerApp.swift */; };
+		980767BDB9674E956BD3B008 /* MacRelay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77556D54001CABBAD5FD42FA /* MacRelay.swift */; };
+		A3A2E3A50CADBA5BB08C53E7 /* RoomTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAAC0428BAFC0EFDF82EAC09 /* RoomTests.swift */; };
+		AD0769E4BDE62E9F05860E52 /* WebTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FCA81249476116E5DA84F63 /* WebTests.swift */; };
+		BEECC5CAEFF3797D62A64A1A /* Room.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1EAB6A0A2B749B90D2CE893 /* Room.swift */; };
+		D1FF5A58C50E92F464001393 /* Sandbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69F3AA6D5FD0900B0D5E68B /* Sandbox.swift */; };
+		D7756F70B9CBC2ED6B8E8FBC /* three.min.js in Resources */ = {isa = PBXBuildFile; fileRef = D08CA27C8180092132DCB31F /* three.min.js */; };
+		E8E0BC7D17D39D12A007F5BC /* SimulatorControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BBF01807F00D6198C3B3CE3 /* SimulatorControl.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2B9AA79AF4DD029F646A6AA3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D6B1021DFEC42623116EABD9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4AFEA5FE570528BD75894BCB;
+			remoteInfo = Playlayer;
+		};
+		92257E615C6E7C3528B3122A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D6B1021DFEC42623116EABD9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4AFEA5FE570528BD75894BCB;
+			remoteInfo = Playlayer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0FCA81249476116E5DA84F63 /* WebTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebTests.swift; sourceTree = "<group>"; };
+		1A105E9A7FA2AC40EA6606AF /* Playlayer.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Playlayer.xcconfig; sourceTree = "<group>"; };
+		2BBF01807F00D6198C3B3CE3 /* SimulatorControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorControl.swift; sourceTree = "<group>"; };
+		2C8C35A8892461BBA4B0BE9E /* RoomUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomUITests.swift; sourceTree = "<group>"; };
+		392C41908A7892DA8C176317 /* Panel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Panel.swift; sourceTree = "<group>"; };
+		4464CB081883331034788E87 /* PlaylayerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PlaylayerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6FB1F9EAE1C8BEAE585FA25C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		77556D54001CABBAD5FD42FA /* MacRelay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacRelay.swift; sourceTree = "<group>"; };
+		885C202678B5F836B78C1E70 /* PlaylayerUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PlaylayerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8ECA3E635E609C85A21AAFCB /* Dictation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dictation.swift; sourceTree = "<group>"; };
+		9859379A2CF5BA0E4D2EAC9F /* Content.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Content.swift; sourceTree = "<group>"; };
+		9883E56EC2BD4616DA0914BF /* Geometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Geometry.swift; sourceTree = "<group>"; };
+		D08CA27C8180092132DCB31F /* three.min.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = three.min.js; sourceTree = "<group>"; };
+		D1EAB6A0A2B749B90D2CE893 /* Room.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Room.swift; sourceTree = "<group>"; };
+		E1B6C5B96CC78A5146A0AC64 /* PlaylayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylayerApp.swift; sourceTree = "<group>"; };
+		E6225137D429E90DF1087A3E /* LayerWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayerWebView.swift; sourceTree = "<group>"; };
+		EAAC0428BAFC0EFDF82EAC09 /* RoomTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomTests.swift; sourceTree = "<group>"; };
+		EEC725C832087E7E60A92F79 /* Playlayer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Playlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F69F3AA6D5FD0900B0D5E68B /* Sandbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sandbox.swift; sourceTree = "<group>"; };
+		F74BCBA657E0A4105063D658 /* Welding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Welding.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A1809E3F89867FCBA94F439 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EEC725C832087E7E60A92F79 /* Playlayer.app */,
+				4464CB081883331034788E87 /* PlaylayerTests.xctest */,
+				885C202678B5F836B78C1E70 /* PlaylayerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1C776AAA5D18CE796F831B7E /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				EAAC0428BAFC0EFDF82EAC09 /* RoomTests.swift */,
+				0FCA81249476116E5DA84F63 /* WebTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		3000266082DFEC845FAE3B8B /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				1A105E9A7FA2AC40EA6606AF /* Playlayer.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		357F72D2EA1898C6CA26B5CB = {
+			isa = PBXGroup;
+			children = (
+				CB42A8F248E089054F7EE1A4 /* App */,
+				3000266082DFEC845FAE3B8B /* Config */,
+				AC3D243495C6CE9CBB0D6923 /* Core */,
+				1C776AAA5D18CE796F831B7E /* Tests */,
+				9859D1B5C1AD613B26AD1B9F /* UITests */,
+				0A1809E3F89867FCBA94F439 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9859D1B5C1AD613B26AD1B9F /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				2C8C35A8892461BBA4B0BE9E /* RoomUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		AC3D243495C6CE9CBB0D6923 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				9859379A2CF5BA0E4D2EAC9F /* Content.swift */,
+				9883E56EC2BD4616DA0914BF /* Geometry.swift */,
+				F69F3AA6D5FD0900B0D5E68B /* Sandbox.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		CB42A8F248E089054F7EE1A4 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8ECA3E635E609C85A21AAFCB /* Dictation.swift */,
+				6FB1F9EAE1C8BEAE585FA25C /* Info.plist */,
+				E6225137D429E90DF1087A3E /* LayerWebView.swift */,
+				77556D54001CABBAD5FD42FA /* MacRelay.swift */,
+				392C41908A7892DA8C176317 /* Panel.swift */,
+				E1B6C5B96CC78A5146A0AC64 /* PlaylayerApp.swift */,
+				D1EAB6A0A2B749B90D2CE893 /* Room.swift */,
+				2BBF01807F00D6198C3B3CE3 /* SimulatorControl.swift */,
+				F74BCBA657E0A4105063D658 /* Welding.swift */,
+				D97B1490FF92DEFF1E42CF0A /* Resources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D97B1490FF92DEFF1E42CF0A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D08CA27C8180092132DCB31F /* three.min.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1AE081B8583851C9CFD3F643 /* PlaylayerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B34AFCEFF62AB566133BE569 /* Build configuration list for PBXNativeTarget "PlaylayerTests" */;
+			buildPhases = (
+				4B4D616AAECAE73856EFC434 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A76AFCE4A8FA169CEDE763FB /* PBXTargetDependency */,
+			);
+			name = PlaylayerTests;
+			packageProductDependencies = (
+			);
+			productName = PlaylayerTests;
+			productReference = 4464CB081883331034788E87 /* PlaylayerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4AFEA5FE570528BD75894BCB /* Playlayer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E33AC058FFA7F9A6E85C755F /* Build configuration list for PBXNativeTarget "Playlayer" */;
+			buildPhases = (
+				3F3916DDA0136039C6884B23 /* Sources */,
+				F4A969FB84BB31EA44251D7D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Playlayer;
+			packageProductDependencies = (
+			);
+			productName = Playlayer;
+			productReference = EEC725C832087E7E60A92F79 /* Playlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9FB853AB6DF36A1161DFD2C7 /* PlaylayerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D385981F180104E0BA7EA93 /* Build configuration list for PBXNativeTarget "PlaylayerUITests" */;
+			buildPhases = (
+				2DA21B58BC0AC096CC528460 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B605A2B73CD089AEB4774BB3 /* PBXTargetDependency */,
+			);
+			name = PlaylayerUITests;
+			packageProductDependencies = (
+			);
+			productName = PlaylayerUITests;
+			productReference = 885C202678B5F836B78C1E70 /* PlaylayerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D6B1021DFEC42623116EABD9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					9FB853AB6DF36A1161DFD2C7 = {
+						TestTargetID = 4AFEA5FE570528BD75894BCB;
+					};
+				};
+			};
+			buildConfigurationList = F3DC16396B21961ED482BF7A /* Build configuration list for PBXProject "Playlayer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 357F72D2EA1898C6CA26B5CB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0A1809E3F89867FCBA94F439 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4AFEA5FE570528BD75894BCB /* Playlayer */,
+				1AE081B8583851C9CFD3F643 /* PlaylayerTests */,
+				9FB853AB6DF36A1161DFD2C7 /* PlaylayerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F4A969FB84BB31EA44251D7D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7756F70B9CBC2ED6B8E8FBC /* three.min.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2DA21B58BC0AC096CC528460 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E69F3D760272A321DC344AC /* RoomUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3F3916DDA0136039C6884B23 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23F24EF1AE0F3F9CB0021CA9 /* Content.swift in Sources */,
+				29ABBD9F26C8F3DC7639F470 /* Dictation.swift in Sources */,
+				6418450800AE4C286A4ADC93 /* Geometry.swift in Sources */,
+				3054A028D248DDBB59105A12 /* LayerWebView.swift in Sources */,
+				980767BDB9674E956BD3B008 /* MacRelay.swift in Sources */,
+				890320442C9D4327DE2C9674 /* Panel.swift in Sources */,
+				8FCCDDA85AA01EB98BC67163 /* PlaylayerApp.swift in Sources */,
+				BEECC5CAEFF3797D62A64A1A /* Room.swift in Sources */,
+				D1FF5A58C50E92F464001393 /* Sandbox.swift in Sources */,
+				E8E0BC7D17D39D12A007F5BC /* SimulatorControl.swift in Sources */,
+				64E82F58BA32D507DFC8D6DB /* Welding.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4B4D616AAECAE73856EFC434 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A3A2E3A50CADBA5BB08C53E7 /* RoomTests.swift in Sources */,
+				AD0769E4BDE62E9F05860E52 /* WebTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A76AFCE4A8FA169CEDE763FB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4AFEA5FE570528BD75894BCB /* Playlayer */;
+			targetProxy = 92257E615C6E7C3528B3122A /* PBXContainerItemProxy */;
+		};
+		B605A2B73CD089AEB4774BB3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4AFEA5FE570528BD75894BCB /* Playlayer */;
+			targetProxy = 2B9AA79AF4DD029F646A6AA3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0953AB1C065BB990D9A940BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1A105E9A7FA2AC40EA6606AF /* Playlayer.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 17;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PLAYLAYER_INITIAL_SCENE = UISceneSessionRoleImmersiveSpaceApplication;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		1BC03D03DCA8E212B54E6B4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_IDENTITY[sdk=xros*]" = "Apple Development";
+				"CODE_SIGN_STYLE[sdk=xros*]" = Automatic;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PLAYLAYER_BUNDLE_ID)";
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Release;
+		};
+		2200804A07A33285458FD06F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_IDENTITY[sdk=xros*]" = "Apple Development";
+				"CODE_SIGN_STYLE[sdk=xros*]" = Automatic;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PLAYLAYER_BUNDLE_ID)";
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Debug;
+		};
+		554B84C59E8880541DAAC113 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1A105E9A7FA2AC40EA6606AF /* Playlayer.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 17;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PLAYLAYER_INITIAL_SCENE = UISceneSessionRoleImmersiveSpaceApplication;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		768B918F9EE1B41DB8EBCEBD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PLAYLAYER_BUNDLE_ID).uitests";
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_TARGET_NAME = Playlayer;
+			};
+			name = Release;
+		};
+		8A19EAE04907E188C3CBDEE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PLAYLAYER_BUNDLE_ID).tests";
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Playlayer.app/Playlayer";
+			};
+			name = Release;
+		};
+		BA1AEA7A7138E5CC9771A4C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PLAYLAYER_BUNDLE_ID).tests";
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Playlayer.app/Playlayer";
+			};
+			name = Debug;
+		};
+		D57E039B1EEFE563CB24712C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PLAYLAYER_BUNDLE_ID).uitests";
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_TARGET_NAME = Playlayer;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4D385981F180104E0BA7EA93 /* Build configuration list for PBXNativeTarget "PlaylayerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D57E039B1EEFE563CB24712C /* Debug */,
+				768B918F9EE1B41DB8EBCEBD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B34AFCEFF62AB566133BE569 /* Build configuration list for PBXNativeTarget "PlaylayerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA1AEA7A7138E5CC9771A4C4 /* Debug */,
+				8A19EAE04907E188C3CBDEE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E33AC058FFA7F9A6E85C755F /* Build configuration list for PBXNativeTarget "Playlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2200804A07A33285458FD06F /* Debug */,
+				1BC03D03DCA8E212B54E6B4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F3DC16396B21961ED482BF7A /* Build configuration list for PBXProject "Playlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				554B84C59E8880541DAAC113 /* Debug */,
+				0953AB1C065BB990D9A940BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D6B1021DFEC42623116EABD9 /* Project object */;
+}

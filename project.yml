@@ -1,0 +1,70 @@
+name: Playlayer
+options:
+  xcodeVersion: "27.3"
+  deploymentTarget:
+    visionOS: "27.0"
+configFiles:
+  Debug: Config/Playlayer.xcconfig
+  Release: Config/Playlayer.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "17"
+    PLAYLAYER_INITIAL_SCENE: UISceneSessionRoleImmersiveSpaceApplication
+    TARGETED_DEVICE_FAMILY: "7"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  Playlayer:
+    type: application
+    platform: visionOS
+    sources: [App, Core]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(PLAYLAYER_BUNDLE_ID)
+        "CODE_SIGN_STYLE[sdk=xros*]": Automatic
+        "CODE_SIGN_IDENTITY[sdk=xros*]": Apple Development
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Playlayer
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+          UIApplicationPreferredDefaultSceneSessionRole: "$(PLAYLAYER_INITIAL_SCENE)"
+          UISceneConfigurations: {}
+        NSWorldSensingUsageDescription: Find walls, floors and tabletops and remember where you placed your creations.
+        NSMicrophoneUsageDescription: Listen while you describe a layer.
+        NSSpeechRecognitionUsageDescription: Turn your voice into a prompt on this device.
+        NSLocalNetworkUsageDescription: Connect to your Mac to create custom layers.
+        NSBonjourServices: ["_playlayer._tcp"]
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+  PlaylayerTests:
+    type: bundle.unit-test
+    platform: visionOS
+    sources: [Tests]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: $(PLAYLAYER_BUNDLE_ID).tests
+    dependencies:
+      - target: Playlayer
+  PlaylayerUITests:
+    type: bundle.ui-testing
+    platform: visionOS
+    sources: [UITests]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: $(PLAYLAYER_BUNDLE_ID).uitests
+    dependencies:
+      - target: Playlayer
+schemes:
+  Playlayer:
+    build:
+      targets:
+        Playlayer: all
+    test:
+      gatherCoverageData: false
+      targets:
+        - PlaylayerTests
+        - PlaylayerUITests

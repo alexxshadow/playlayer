@@ -1,0 +1,35 @@
+# Local credentials and signing overrides
+.env
+.env.*
+*.env
+*.env.*
+!/.env.example
+Config/Local.xcconfig
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+
+# Xcode and Swift
+xcuserdata/
+*.xcuserstate
+*.xcresult/
+*.xcarchive/
+*.dSYM/
+*.ipa
+DerivedData/
+.build/
+.swiftpm/
+build/
+
+# Relay output and local app data
+node_modules/
+*.log
+*.pid
+*.xcconfig.local
+walls-v1.json
+Images/
+.DS_Store
+._*
