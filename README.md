@@ -1,6 +1,16 @@
-# Playlayer
+<p align="center">
+  <img src="docs/brand/playlayer-header.jpeg" alt="A mixed reality headset surrounded by flowing pink and purple shapes" width="100%">
+</p>
 
-**A mixed reality playground for Apple Vision Pro.** Draw a frame on a wall, describe what goes inside, and pull your creation into the room.
+<h1 align="center">
+  <img src="docs/brand/playlayer-logo.jpg" alt="Playlayer logo" width="48" height="48" align="middle">
+  Playlayer
+</h1>
+
+<p align="center">
+  <strong>A mixed reality playground for Apple Vision Pro.</strong><br>
+  Draw a frame on a wall, describe what goes inside, and pull your creation into the room.
+</p>
 
 I ran Playlayer with [Jonas Lamis](https://x.com/jonaslamis) back in 2021. The idea was to let you make things right there in the room, wherever you had space for them. We were a little ahead of the AR tech at the time, and sadly we ended up parking the project.
 
