@@ -1,8 +1,28 @@
 # Playlayer
 
-Playlayer is a voice-driven mixed reality demo for Apple Vision Pro. Pinch and draw a rectangle on a wall to create a picture, web app or game. Pull the rectangle into the room with your other hand to create a 3D model you can pick up, resize and drop onto a table.
+**A mixed reality playground for Apple Vision Pro.** Draw a frame on a wall, describe what goes inside, and pull your creation into the room.
 
-The headset handles room tracking, dictation and rendering. A small Node.js relay on your Mac calls OpenAI. You can try the simulator tests offline using the included fixture.
+I ran Playlayer with [Jonas Lamis](https://x.com/jonaslamis) back in 2021. The idea was to let you make things right there in the room, wherever you had space for them. We were a little ahead of the AR tech at the time, and sadly we ended up parking the project.
+
+A few years later, I thought it would be fun to see how much of that original vision I could bring to life with an Apple Vision Pro and a little help from AI.
+
+I have no plans to revive the business. I do have a few ideas for tech demos, though, and I’m hoping to share them here as I go.
+
+## From a picture on the wall to a robot on your desk
+
+Draw a rectangle on a wall and say **“Make me a turquoise robot with amber eyes.”** When the picture appears, draw a second rectangle and pull it out into the room with your other hand.
+
+Now say **“Make this in 3D.”**
+
+Playlayer uses the picture as a reference. Pick up the robot, turn around and drop it onto your desk. Once it lands, pinch with both hands to turn it or change its size while its feet stay put.
+
+You can also make interactive pages and games. Each creation has its own spot in the room.
+
+[Setup](#requirements) · [Gestures](docs/gestures.md) · [Offline tests](#test-without-a-key) · [Troubleshooting](#troubleshooting)
+
+## How it works
+
+The headset handles room tracking, dictation and rendering. A small Node.js relay on your Mac calls OpenAI. The relay keeps the API key on the Mac. The included offline fixture lets you run the tests without an API key.
 
 ## Requirements
 
